@@ -22690,6 +22690,7 @@
 ./poc_all/cve/CVE-2001-0537_90.yaml
 ./poc_all/cve/CVE-2001-0537_91.yaml
 ./poc_all/cve/CVE-2001-0537_92.yaml
+./poc_all/cve/CVE-2001-0537_93.yaml
 ./poc_all/cve/CVE-2001-1473.yaml
 ./poc_all/cve/CVE-2001-1473_1.yaml
 ./poc_all/cve/CVE-2001-1473_10.yaml
@@ -24891,6 +24892,7 @@
 ./poc_all/cve/CVE-2005-1810_1.yaml
 ./poc_all/cve/CVE-2005-1810_2.yaml
 ./poc_all/cve/CVE-2005-1921.yaml
+./poc_all/cve/CVE-2005-1921_1.yaml
 ./poc_all/cve/CVE-2005-2107-ec1bcaed212ebfd2c50dfd10a5e482c4.yaml
 ./poc_all/cve/CVE-2005-2107-ec1bcaed212ebfd2c50dfd10a5e482c4_1.yaml
 ./poc_all/cve/CVE-2005-2107-wordpress-35ac717c-e299-4a56-bead-cb1d050da75c.yaml
@@ -28522,6 +28524,7 @@
 ./poc_all/cve/CVE-2008-1059_165.yaml
 ./poc_all/cve/CVE-2008-1059_166.yaml
 ./poc_all/cve/CVE-2008-1059_167.yaml
+./poc_all/cve/CVE-2008-1059_168.yaml
 ./poc_all/cve/CVE-2008-1059_17.yaml
 ./poc_all/cve/CVE-2008-1059_18.yaml
 ./poc_all/cve/CVE-2008-1059_19.yaml
@@ -28752,6 +28755,7 @@
 ./poc_all/cve/CVE-2008-1061_179.yaml
 ./poc_all/cve/CVE-2008-1061_18.yaml
 ./poc_all/cve/CVE-2008-1061_180.yaml
+./poc_all/cve/CVE-2008-1061_181.yaml
 ./poc_all/cve/CVE-2008-1061_19.yaml
 ./poc_all/cve/CVE-2008-1061_2.yaml
 ./poc_all/cve/CVE-2008-1061_20.yaml
@@ -29158,6 +29162,7 @@
 ./poc_all/cve/CVE-2008-2052_76.yaml
 ./poc_all/cve/CVE-2008-2052_77.yaml
 ./poc_all/cve/CVE-2008-2052_78.yaml
+./poc_all/cve/CVE-2008-2052_79.yaml
 ./poc_all/cve/CVE-2008-2052_8.yaml
 ./poc_all/cve/CVE-2008-2052_8_1.yaml
 ./poc_all/cve/CVE-2008-2052_9.yaml
@@ -30971,6 +30976,7 @@
 ./poc_all/cve/CVE-2008-6465_189.yaml
 ./poc_all/cve/CVE-2008-6465_19.yaml
 ./poc_all/cve/CVE-2008-6465_190.yaml
+./poc_all/cve/CVE-2008-6465_191.yaml
 ./poc_all/cve/CVE-2008-6465_2.yaml
 ./poc_all/cve/CVE-2008-6465_20.yaml
 ./poc_all/cve/CVE-2008-6465_21.yaml
@@ -31386,6 +31392,7 @@
 ./poc_all/cve/CVE-2008-6982_185.yaml
 ./poc_all/cve/CVE-2008-6982_186.yaml
 ./poc_all/cve/CVE-2008-6982_187.yaml
+./poc_all/cve/CVE-2008-6982_188.yaml
 ./poc_all/cve/CVE-2008-6982_19.yaml
 ./poc_all/cve/CVE-2008-6982_1_1.yaml
 ./poc_all/cve/CVE-2008-6982_2.yaml
@@ -35267,6 +35274,7 @@
 ./poc_all/cve/CVE-2010-0738_3.yaml
 ./poc_all/cve/CVE-2010-0738_4.yaml
 ./poc_all/cve/CVE-2010-0738_5.yaml
+./poc_all/cve/CVE-2010-0738_6.yaml
 ./poc_all/cve/CVE-2010-0759.yaml
 ./poc_all/cve/CVE-2010-0759_1.yaml
 ./poc_all/cve/CVE-2010-0759_10.yaml
@@ -39669,6 +39677,7 @@
 ./poc_all/cve/CVE-2010-1428_2.yaml
 ./poc_all/cve/CVE-2010-1428_3.yaml
 ./poc_all/cve/CVE-2010-1428_4.yaml
+./poc_all/cve/CVE-2010-1428_5.yaml
 ./poc_all/cve/CVE-2010-1429.yaml
 ./poc_all/cve/CVE-2010-1429_1.yaml
 ./poc_all/cve/CVE-2010-1429_10.yaml
@@ -43219,6 +43228,7 @@
 ./poc_all/cve/CVE-2010-1586_195.yaml
 ./poc_all/cve/CVE-2010-1586_196.yaml
 ./poc_all/cve/CVE-2010-1586_197.yaml
+./poc_all/cve/CVE-2010-1586_198.yaml
 ./poc_all/cve/CVE-2010-1586_2.yaml
 ./poc_all/cve/CVE-2010-1586_20.yaml
 ./poc_all/cve/CVE-2010-1586_21.yaml
@@ -58137,6 +58147,7 @@
 ./poc_all/cve/CVE-2012-0394_85.yaml
 ./poc_all/cve/CVE-2012-0394_86.yaml
 ./poc_all/cve/CVE-2012-0394_87.yaml
+./poc_all/cve/CVE-2012-0394_88.yaml
 ./poc_all/cve/CVE-2012-0394_9.yaml
 ./poc_all/cve/CVE-2012-0694.yaml
 ./poc_all/cve/CVE-2012-0785.yaml
@@ -59904,6 +59915,7 @@
 ./poc_all/cve/CVE-2012-2920_2.yaml
 ./poc_all/cve/CVE-2012-3152.yaml
 ./poc_all/cve/CVE-2012-3152_1.yaml
+./poc_all/cve/CVE-2012-3152_2.yaml
 ./poc_all/cve/CVE-2012-3153.yaml
 ./poc_all/cve/CVE-2012-3153_1.yaml
 ./poc_all/cve/CVE-2012-3153_10.yaml
@@ -61795,6 +61807,7 @@
 ./poc_all/cve/CVE-2012-4982_184.yaml
 ./poc_all/cve/CVE-2012-4982_185.yaml
 ./poc_all/cve/CVE-2012-4982_186.yaml
+./poc_all/cve/CVE-2012-4982_187.yaml
 ./poc_all/cve/CVE-2012-4982_19.yaml
 ./poc_all/cve/CVE-2012-4982_1_1.yaml
 ./poc_all/cve/CVE-2012-4982_2.yaml
@@ -73028,6 +73041,7 @@
 ./poc_all/cve/CVE-2014-6287_42.yaml
 ./poc_all/cve/CVE-2014-6287_43.yaml
 ./poc_all/cve/CVE-2014-6287_44.yaml
+./poc_all/cve/CVE-2014-6287_45.yaml
 ./poc_all/cve/CVE-2014-6287_5.yaml
 ./poc_all/cve/CVE-2014-6287_6.yaml
 ./poc_all/cve/CVE-2014-6287_7.yaml
@@ -80095,6 +80109,7 @@
 ./poc_all/cve/CVE-2015-2863_159.yaml
 ./poc_all/cve/CVE-2015-2863_16.yaml
 ./poc_all/cve/CVE-2015-2863_160.yaml
+./poc_all/cve/CVE-2015-2863_161.yaml
 ./poc_all/cve/CVE-2015-2863_17.yaml
 ./poc_all/cve/CVE-2015-2863_18.yaml
 ./poc_all/cve/CVE-2015-2863_19.yaml
@@ -80388,6 +80403,7 @@
 ./poc_all/cve/CVE-2015-3035_74.yaml
 ./poc_all/cve/CVE-2015-3035_75.yaml
 ./poc_all/cve/CVE-2015-3035_76.yaml
+./poc_all/cve/CVE-2015-3035_77.yaml
 ./poc_all/cve/CVE-2015-3035_8.yaml
 ./poc_all/cve/CVE-2015-3035_9.yaml
 ./poc_all/cve/CVE-2015-3173-1a326eb3e821c26ab4cc717de2e086d9.yaml
@@ -84945,6 +84961,7 @@
 ./poc_all/cve/CVE-2015-7501.yaml
 ./poc_all/cve/CVE-2015-7501_1.yaml
 ./poc_all/cve/CVE-2015-7501_10.yaml
+./poc_all/cve/CVE-2015-7501_11.yaml
 ./poc_all/cve/CVE-2015-7501_2.yaml
 ./poc_all/cve/CVE-2015-7501_3.yaml
 ./poc_all/cve/CVE-2015-7501_4.yaml
@@ -93745,6 +93762,7 @@
 ./poc_all/cve/CVE-2016-10368_173.yaml
 ./poc_all/cve/CVE-2016-10368_174.yaml
 ./poc_all/cve/CVE-2016-10368_175.yaml
+./poc_all/cve/CVE-2016-10368_176.yaml
 ./poc_all/cve/CVE-2016-10368_18.yaml
 ./poc_all/cve/CVE-2016-10368_19.yaml
 ./poc_all/cve/CVE-2016-10368_2.yaml
@@ -96724,6 +96742,7 @@
 ./poc_all/cve/CVE-2016-2222_2.yaml
 ./poc_all/cve/CVE-2016-2386.yaml
 ./poc_all/cve/CVE-2016-2386_1.yaml
+./poc_all/cve/CVE-2016-2388.yaml
 ./poc_all/cve/CVE-2016-2389.yaml
 ./poc_all/cve/CVE-2016-2389_1.yaml
 ./poc_all/cve/CVE-2016-2389_10.yaml
@@ -97003,6 +97022,7 @@
 ./poc_all/cve/CVE-2016-3510_7.yaml
 ./poc_all/cve/CVE-2016-3510_8.yaml
 ./poc_all/cve/CVE-2016-3510_9.yaml
+./poc_all/cve/CVE-2016-3976.yaml
 ./poc_all/cve/CVE-2016-3978.yaml
 ./poc_all/cve/CVE-2016-3978_1.yaml
 ./poc_all/cve/CVE-2016-3978_10.yaml
@@ -97645,8 +97665,10 @@
 ./poc_all/cve/CVE-2016-5674_74.yaml
 ./poc_all/cve/CVE-2016-5674_75.yaml
 ./poc_all/cve/CVE-2016-5674_76.yaml
+./poc_all/cve/CVE-2016-5674_77.yaml
 ./poc_all/cve/CVE-2016-5674_8.yaml
 ./poc_all/cve/CVE-2016-5674_9.yaml
+./poc_all/cve/CVE-2016-5734.yaml
 ./poc_all/cve/CVE-2016-5832-6ba17995afe1e8eba74c2c2732b9a74e.yaml
 ./poc_all/cve/CVE-2016-5832-6ba17995afe1e8eba74c2c2732b9a74e_1.yaml
 ./poc_all/cve/CVE-2016-5832-wordpress-16102d4c-86d6-471e-b787-54e4bc14b5a2.yaml
@@ -97714,6 +97736,7 @@
 ./poc_all/cve/CVE-2016-6195_112.yaml
 ./poc_all/cve/CVE-2016-6195_113.yaml
 ./poc_all/cve/CVE-2016-6195_114.yaml
+./poc_all/cve/CVE-2016-6195_115.yaml
 ./poc_all/cve/CVE-2016-6195_12.yaml
 ./poc_all/cve/CVE-2016-6195_13.yaml
 ./poc_all/cve/CVE-2016-6195_14.yaml
@@ -98095,6 +98118,7 @@
 ./poc_all/cve/CVE-2016-7834_152.yaml
 ./poc_all/cve/CVE-2016-7834_153.yaml
 ./poc_all/cve/CVE-2016-7834_154.yaml
+./poc_all/cve/CVE-2016-7834_155.yaml
 ./poc_all/cve/CVE-2016-7834_16.yaml
 ./poc_all/cve/CVE-2016-7834_17.yaml
 ./poc_all/cve/CVE-2016-7834_18.yaml
@@ -98567,7 +98591,10 @@
 ./poc_all/cve/CVE-2016-8706_97.yaml
 ./poc_all/cve/CVE-2016-8706_98.yaml
 ./poc_all/cve/CVE-2016-8706_99.yaml
+./poc_all/cve/CVE-2016-8735-tomcat-jmx-rce.yaml
 ./poc_all/cve/CVE-2016-8735.yaml
+./poc_all/cve/CVE-2016-8869.yaml
+./poc_all/cve/CVE-2016-8870.yaml
 ./poc_all/cve/CVE-2016-9263-27497d8965222c35f38108456e98b280.yaml
 ./poc_all/cve/CVE-2016-9263.yaml
 ./poc_all/cve/CVE-2016-9263_1.yaml
@@ -544005,6 +544032,7 @@
 ./poc_all/cve/CVE-2024-4325_164.yaml
 ./poc_all/cve/CVE-2024-4325_165.yaml
 ./poc_all/cve/CVE-2024-4325_166.yaml
+./poc_all/cve/CVE-2024-4325_167.yaml
 ./poc_all/cve/CVE-2024-4325_17.yaml
 ./poc_all/cve/CVE-2024-4325_18.yaml
 ./poc_all/cve/CVE-2024-4325_19.yaml
@@ -680634,6 +680662,7 @@
 ./poc_all/cve/CVE-2026-44578_62.yaml
 ./poc_all/cve/CVE-2026-44578_63.yaml
 ./poc_all/cve/CVE-2026-44578_64.yaml
+./poc_all/cve/CVE-2026-44578_65.yaml
 ./poc_all/cve/CVE-2026-44578_7.yaml
 ./poc_all/cve/CVE-2026-44578_8.yaml
 ./poc_all/cve/CVE-2026-44578_9.yaml
@@ -786018,6 +786047,7 @@
 ./poc_all/other/missing-hsts_2.yaml
 ./poc_all/other/missing-hsts_3.yaml
 ./poc_all/other/missing-hsts_4.yaml
+./poc_all/other/missing-mta-sts-record.yaml
 ./poc_all/other/missing-sri.yaml
 ./poc_all/other/missing-sri_1.yaml
 ./poc_all/other/missing-sri_2.yaml
@@ -786025,6 +786055,7 @@
 ./poc_all/other/missing-sri_4.yaml
 ./poc_all/other/missing-sri_5.yaml
 ./poc_all/other/missing-sri_6.yaml
+./poc_all/other/missing-tls-rpt-record.yaml
 ./poc_all/other/missing-x-content-type-options.yaml
 ./poc_all/other/missing-x-content-type-options_1.yaml
 ./poc_all/other/missing-x-frame-options.yaml
@@ -864437,6 +864468,7 @@
 ./poc_all/ssrf/openbmcs-ssrf_9.yaml
 ./poc_all/ssrf/openclaw-media-ssrf.yaml
 ./poc_all/ssrf/owasp-top10-a10-ssrf-metadata-endpoint.yaml
+./poc_all/ssrf/owasp-top10-a10-ssrf-metadata-endpoint_1.yaml
 ./poc_all/ssrf/poc-yaml-vmware-vcenter-ssrf.yaml
 ./poc_all/ssrf/poc-yaml-vmware-vcenter-ssrf_1.yaml
 ./poc_all/ssrf/podcast-generator-ssrf.yaml
